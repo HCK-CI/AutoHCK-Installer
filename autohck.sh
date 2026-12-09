@@ -59,7 +59,7 @@ install_ruby() {
   # get keys from https://rvm.io/
   import_keys
 
-  curl -sSL https://get.rvm.io | bash -s stable
+  curl -sSL https://raw.githubusercontent.com/rvm/rvm/master/binscripts/rvm-installer | bash -s stable
 
   [ ! -f /etc/profile.d/rvm.sh ] || source /etc/profile.d/rvm.sh
   [ ! -f "${HOME}/.rvm/scripts/rvm" ] || source "${HOME}/.rvm/scripts/rvm"
