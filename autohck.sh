@@ -2,6 +2,7 @@
 
 set -e
 
+RVM_VERSION=1.29.12
 RUBY_VERSION=3.3.7
 
 import_keys() {
@@ -59,7 +60,7 @@ install_ruby() {
   # get keys from https://rvm.io/
   import_keys
 
-  curl -sSL https://raw.githubusercontent.com/rvm/rvm/master/binscripts/rvm-installer | bash -s stable
+  curl -sSL https://raw.githubusercontent.com/rvm/rvm/master/binscripts/rvm-installer | bash -s "${RVM_VERSION}"
 
   [ ! -f /etc/profile.d/rvm.sh ] || source /etc/profile.d/rvm.sh
   [ ! -f "${HOME}/.rvm/scripts/rvm" ] || source "${HOME}/.rvm/scripts/rvm"
